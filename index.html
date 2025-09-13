@@ -1,0 +1,82 @@
+<html>
+    <head>
+        <title>
+            Text Opertion
+        </title>
+        <style>
+            .btn-container{
+                display: flex;
+                justify-content: space-around;
+                flex-wrap: wrap;
+                gap: 10px;
+                margin-top: 20px;
+            }
+            .btn{
+                padding: 2px, 10px;
+                font-size: 16px;
+                cursor: pointer;
+                border: none;
+                border-radius: 5px;
+                background-color: rgb(212, 115, 148);
+                color: white;
+                width: 120px;
+            }
+            #inputText{
+                width: 100%;
+                padding: 10px;
+                font-size: 16px;
+                box-sizing: border-box;
+
+            }
+        </style>
+    </head>
+    <body>
+        <input type="text" id="inputText"placehodler="Enter text here"/>
+        <p id="resultParagraph"> Result disoplay</p>
+        
+        <div class="btn-container">
+            <button class="btn" onclick="upperCase()">Uppercase</button>
+             <button class="btn" onclick="lowerCase()">Lowercase</button>
+              <button class="btn"  onclick="reverscase()">Reverse</button>
+               <button class="btn" onclick="wordCount()">wordCount</button>
+                <button class="btn" onclick="textLength()">Length</button>
+                  <button class="btn"onclick="clearText()" >Clear</button>
+                  
+        </div>
+        
+   <script>
+    const inputElement=document.getElementById("inputText");
+    const resultParagraph= document.getElementById("resultParagraph");
+
+    const upperCase=()=>{
+        resultParagraph.innerText=inputElement.value.toUpperCase();
+    };
+    const lowerCase=()=>{
+        resultParagraph.innerText=inputElement.value.toLowerCase();
+    };
+    const reverseText=()=>{
+        
+    };
+    const wordCount =()=>{
+        resultParagraph.innerText= value.split("");
+    }
+    const textLength=() =>{
+        resultParagraph.innerText=`Length:${inputElement.value.length}`;
+    };
+const clearText=()=>
+{
+    inputElement.value=" ";
+    resultParagraph.innerText= " Result will be displayed here";
+};
+
+
+
+
+</script>
+
+
+
+
+
+    </body>
+</html>
